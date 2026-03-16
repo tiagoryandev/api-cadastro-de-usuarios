@@ -7,3 +7,10 @@ export const createUserSchema = zod.object({
     password: zod.string().min(8).max(120),
   }),
 });
+
+export const generateTokenSchema = zod.object({
+  body: zod.object({
+    email: zod.email().max(255),
+    password: zod.string().min(8).max(120),
+  }),
+});
